@@ -1,0 +1,325 @@
+/* reset */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FONTE */
+/* font til h1 og h2: handlee */
+/* font til h3: grape nuts */
+/* font til link og p: Montserrat Alternates */
+
+/* FARVER */
+
+.color1 {
+  color: black;
+}
+.color2 {
+  color: #ffffff;
+}
+.color3 {
+  color: #bf6a02;
+}
+.color4 {
+  color: #fffddb;
+}
+.color5 {
+  color: #3a6c31;
+}
+
+/***** GENERELT *****/
+
+header {
+  border-bottom: 3px solid black;
+  display: inline-block;
+  padding-bottom: 0px;
+}
+body {
+  background-color: #fffddb;
+}
+
+/* footer */
+footer {
+  border-top: 3px solid black;
+  margin-top: 4rem;
+}
+.grid_3-2 {
+  text-align: center;
+  margin-top: 4rem;
+  margin-bottom: 2rem;
+}
+
+.mail {
+  margin-top: 12px;
+  border-radius: 10px;
+  border: 2px solid #3a6c31;
+  padding: 5px;
+  cursor: pointer;
+  background-color: #3a6c31;
+  color: #ffffff;
+}
+
+/* skrifter */
+h1 {
+  font-family: "handlee";
+  color: #000000;
+  font-size: 8rem;
+  margin-block: 4rem;
+  text-decoration: underline #3a6c31 6px;
+}
+h2 {
+  font-family: "handlee";
+  color: #bf6a02;
+  font-size: 3rem;
+  margin-top: 4rem;
+}
+h3 {
+  font-family: "grape nuts";
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  margin-top: 2rem;
+}
+p {
+  font-family: "Montserrat Alternates";
+  font-size: 1rem;
+}
+
+/* menu */
+.logo img {
+  width: auto;
+  height: auto;
+  max-width: 80px;
+  margin-right: 2rem;
+}
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.menu li {
+  margin-right: 20px;
+}
+.menu .li_text {
+  margin-top: 10px;
+}
+
+/* ikoner */
+.fa-solid {
+  color: #bf6a02;
+  cursor: pointer;
+}
+
+.star {
+  margin-left: auto;
+  color: #bf6a02;
+  cursor: pointer;
+}
+.søg {
+  color: #bf6a02;
+  cursor: pointer;
+}
+.person {
+  color: #bf6a02;
+  cursor: pointer;
+}
+/*  */
+
+.menu li:last-child {
+  margin-right: 0;
+}
+.menu a {
+  display: block;
+  color: #000000;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+  font-size: 1rem;
+  padding-inline: 1rem;
+  border-radius: 10px;
+  border: 2px solid #3a6c31;
+  padding: 5px;
+  font-family: "Montserrat Alternates";
+}
+.menu a:hover {
+  background-color: #3a6c31;
+}
+
+/********************** Mobil **********************/
+
+/*********** Forside ***********/
+
+.forsideh1 {
+  color: white;
+  text-decoration: none;
+}
+
+/* menu på opskrifter */
+.forside-grid_1-1-1 {
+  margin-block: 1.5rem;
+  font-size: 1.5rem;
+  text-align: center;
+  gap: 10%;
+  margin-inline: 2rem;
+}
+.felt {
+  display: block;
+  color: #000000;
+  border-radius: 10px;
+  border: 2px solid #3a6c31;
+  font-family: "Grape nuts";
+}
+.billed2_forside {
+  border-radius: 50px;
+}
+
+/* link "ugens madplan" */
+
+.linkmadplan:hover {
+  background-color: #3a6c31;
+}
+.madplan {
+  margin-block: 3rem;
+}
+.linkmadplan {
+  color: #bf6a02;
+  text-decoration: none;
+  font-weight: lighter;
+  font-size: 3rem;
+  border-radius: 25px;
+  padding-inline: 1rem;
+  border: 2px solid #3a6c31;
+  padding-left: 15px;
+  padding-right: 15px;
+  font-family: "handlee";
+}
+
+.linkmadplan:hover {
+  color: #bf6a02;
+  background-color: #3a6c31;
+}
+
+@media (max-width: 1000px) {
+  /* skrift */
+  p {
+    font-size: 13px;
+  }
+  h2 {
+    font-size: 3rem;
+  }
+  .forsideh1 {
+    font-size: 4rem;
+    color: white;
+  }
+
+  /* billed under link */
+  .billed2_forside {
+    display: block;
+    margin: auto;
+  }
+  .menu {
+    display: none;
+  }
+
+  /* madplan */
+  h1 {
+    font-family: Handlee;
+    font-size: 4rem;
+  }
+
+  .grid_1-1-1 p {
+    margin-left: 1rem;
+  }
+  /* netto  */
+  .titel_netto {
+    font-size: 4rem;
+  }
+
+  /* Netto */
+  .titel_netto {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+}
+
+/* madplan */
+.h2_madplan {
+  text-align: center;
+  margin-top: 0%;
+}
+
+.grid_1-1-1 {
+  gap: 30px;
+}
+
+.madplan-grid_1-1 {
+  display: block;
+  border: 2px solid #3a6c31;
+  padding: 20px;
+}
+.madplan-søndag {
+  display: block;
+  border: 2px solid #3a6c31;
+  padding: 20px;
+  margin-inline: 2rem;
+}
+
+/* netto opskrifter */
+.titel_netto {
+  margin-top: 8rem;
+  margin-bottom: 5rem;
+  text-align: center;
+}
+
+.opskrift {
+  display: block;
+  border: 2px solid #3a6c31;
+  padding: 20px;
+}
+
+.opskrift p {
+  margin-block: 1rem;
+}
+
+.altnetto {
+  gap: 30px;
+  margin-inline: 2rem;
+}
+
+/********* Desktop *********/
+
+/* forside */
+
+@media (min-width: 1000px) {
+  h1 {
+    font-family: Handlee;
+    font-size: 9rem;
+  }
+
+  /* madplan */
+  .grid_1-1-1 p {
+    margin-top: 1rem;
+  }
+  .helesøndag p {
+    margin-inline: 2rem;
+  }
+
+  /*menu */
+  .person {
+    border-left: 2px solid black;
+    height: 60px;
+    padding-left: 5px;
+  }
+  .logo img {
+    border-right: 2px solid black;
+    height: 60px;
+    padding-right: 16px;
+  }
+}
